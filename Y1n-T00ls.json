@@ -2,7 +2,7 @@
   {
   "visibility": "VISIBLE",
     "upgrade_skin_enabled": true,
-    "upgrade_skin_disabled_versions": ["2.1"],
+    "upgrade_skin_disabled_versions": [],
   "min_version": "2.1",
   "app_name": "Yin Tools",
   "dialog_title": "latest version available, update now",
